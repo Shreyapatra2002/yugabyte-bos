@@ -117,11 +117,11 @@ export default function Sidebar({ activeTab, setActiveTab, isOpen, setIsOpen, us
 
       <aside
         id="dashboard-sidebar"
-        className={`fixed md:sticky top-14 sm:top-16 left-0 bottom-0 h-[calc(100dvh-3.5rem)] sm:h-[calc(100dvh-4rem)] w-[min(16rem,85vw)] md:w-64 bg-slate-950 border-r border-slate-900 z-40 transition-transform duration-300 ease-out md:translate-x-0 overflow-y-auto flex flex-col justify-between shadow-2xl md:shadow-none ${
-          isOpen ? 'translate-x-0' : '-translate-x-full'
+        className={`fixed top-14 sm:top-16 left-0 z-40 h-[calc(100dvh-3.5rem)] sm:h-[calc(100dvh-4rem)] w-[min(16rem,85vw)] md:w-64 bg-slate-950 border-r border-slate-900 transition-transform duration-300 ease-out flex flex-col shadow-2xl md:shadow-none ${
+          isOpen ? 'translate-x-0' : '-translate-x-full md:translate-x-0'
         }`}
       >
-        <div className="px-3 sm:px-4 py-5 sm:py-6 flex-1">
+        <div className="px-3 sm:px-4 py-5 sm:py-6 flex-1 overflow-y-auto overscroll-contain">
           
           <motion.div
             initial={{ opacity: 0, y: 8 }}
@@ -206,7 +206,7 @@ export default function Sidebar({ activeTab, setActiveTab, isOpen, setIsOpen, us
 
         </div>
 
-        <div className="p-3 sm:p-4 bg-slate-950 border-t border-slate-900 safe-bottom">
+        <div className="p-3 sm:p-4 bg-slate-950 border-t border-slate-900 safe-bottom shrink-0">
           <div className="flex items-center justify-between text-xs text-slate-500 font-mono">
             <div className="flex items-center gap-1.5 min-w-0">
               <BookmarkCheck size={14} className="text-emerald-500 shrink-0" />

@@ -385,7 +385,7 @@ export default function App() {
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -12 }}
               transition={{ duration: 0.35, ease: 'easeOut' }}
-              className="w-full flex-1 flex flex-col md:flex-row relative"
+              className="w-full flex-1 flex flex-col md:flex-row relative min-h-0"
             >
               <Sidebar 
                 activeTab={dashboardTab} 
@@ -396,8 +396,8 @@ export default function App() {
                 setUserRole={setUserRole}
               />
 
-              {/* Standard screen viewing space */}
-              <div className="flex-1 min-w-0 bg-slate-950 pb-nav-safe md:pb-0 overflow-x-hidden">
+              {/* Main content — offset for fixed sidebar on desktop */}
+              <div className="flex-1 min-w-0 md:ml-64 bg-slate-950 pb-nav-safe md:pb-0 overflow-x-hidden">
                 <DashboardView 
                   activeTab={dashboardTab}
                   setActiveTab={setDashboardTab} 
